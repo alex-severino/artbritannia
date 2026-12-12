@@ -12,23 +12,30 @@ export function GET() {
   <style>
     * { box-sizing: border-box; }
     body { margin: 0; background: #f9f7f8; color: #17161c; font: 17px/1.65 system-ui, sans-serif; }
-    header { background: #ffa7d4; }
+    header { background-color: #ffa7d4; background-image: linear-gradient(90deg, #ffa7d4 18%, transparent 85%), repeating-linear-gradient(90deg, transparent 0 60px, #a13d722e 60px 61px), repeating-linear-gradient(0deg, transparent 0 60px, #a13d722e 60px 61px); }
+    .site-header { min-height: 64px; padding: 7px clamp(17px,4vw,64px); display: flex; flex-wrap: wrap; align-items: center; justify-content: space-between; gap: 0 24px; color: #17161c; background: #ffa7d4; border-bottom: 1px solid rgb(23 22 28 / 24%); }
+    .site-header a { display: inline-flex; align-items: center; min-height: 44px; color: #17161c; }
+    .brand { font-size: 1.55rem; font-weight: 900; letter-spacing: -.052em; text-decoration: none; }
     .content { width: min(100% - 48px, 720px); margin-inline: auto; }
-    header .content { padding-block: 28px; }
-    nav { display: flex; flex-wrap: wrap; gap: 8px 24px; font-weight: 700; }
+    header .content { padding-block: clamp(28px, 6vw, 60px); }
+    nav { display: flex; gap: clamp(13px,3vw,36px); font-weight: 700; font-size: .875rem; }
     a { color: #672045; overflow-wrap: anywhere; text-underline-offset: .18em; }
     header a { color: #17161c; }
     a:focus-visible { outline: 2px solid currentColor; outline-offset: 4px; }
-    h1 { font-size: clamp(2.5rem, 9vw, 5rem); letter-spacing: -.065em; line-height: 1; margin: 12px 0 0; }
+    h1 { font-size: clamp(2.5rem, 9vw, 5rem); letter-spacing: normal; line-height: 1.05; margin: 0; }
     h2 { font-size: 1.4rem; line-height: 1.25; margin: 32px 0 8px; }
     p { margin: 0 0 12px; }
     main { padding-block: 22px 60px; }
     address { font-style: normal; }
+    @media(max-width: 420px) { .site-header { gap: 0 10px; } .brand { font-size: 1.3rem; } nav { font-size: .78rem; } }
   </style>
 </head>
 <body>
+  <div class="site-header">
+    <a class="brand" href="/lovelace-brief" aria-label="Lovelace Brief home">lovelacebrief</a>
+    <nav aria-label="Lovelace Brief links"><a href="/lovelace-brief/support">Support</a><a href="/lovelace-brief/privacy" aria-current="page">Privacy Policy</a></nav>
+  </div>
   <header><div class="content">
-    <nav aria-label="Lovelace Brief links"><a href="/lovelace-brief">Lovelace Brief</a><a href="/lovelace-brief/support">Support</a></nav>
     <h1>Privacy Policy</h1>
   </div></header>
   <main class="content">

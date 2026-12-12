@@ -1,4 +1,5 @@
 import type { Metadata } from "next";
+import { LovelaceBriefSiteHeader } from "../site-header";
 import styles from "./support.module.css";
 
 export const metadata: Metadata = {
@@ -11,9 +12,9 @@ const supportEmail = "hello@artbritannia.com";
 export default function LovelaceBriefSupport() {
   return (
     <main className={styles.page}>
+      <LovelaceBriefSiteHeader current="support" />
       <header className={styles.header}>
         <div className={styles.content}>
-          <p className={styles.brand}>Lovelace Brief</p>
           <h1>Support</h1>
         </div>
       </header>
