@@ -1,0 +1,60 @@
+.page {
+  min-height: 100svh;
+  background-color: #f9f7f8;
+  color: #17161c;
+  font-family: system-ui, sans-serif;
+  line-height: 1.6;
+}
+
+.header {
+  padding-block: clamp(28px, 6vw, 60px);
+  background-color: #ffa7d4;
+}
+
+.content {
+  width: min(100% - 48px, 680px);
+  margin-inline: auto;
+}
+
+.brand {
+  margin: 0 0 8px;
+  font-size: 1.125rem;
+  font-weight: 750;
+}
+
+.header h1 {
+  margin: 0;
+  font-size: clamp(3rem, 10vw, 5rem);
+  font-weight: 900;
+  letter-spacing: -.065em;
+  line-height: 1.05;
+}
+
+.section {
+  padding-block: 28px;
+}
+
+.section + .section {
+  border-top: 1px solid #e4d9e1;
+}
+
+.section h2 {
+  margin: 0 0 10px;
+  font-size: 1.45rem;
+  line-height: 1.25;
+}
+
+.section p {
+  max-width: 58ch;
+  margin: 0;
+}
+
+.email {
+  display: inline-block;
+  margin-bottom: 10px;
+  color: #8b2358;
+  font-weight: 700;
+  text-decoration: underline;
+  text-underline-offset: .2em;
+  overflow-wrap: anywhere;
+}
