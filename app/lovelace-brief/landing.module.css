@@ -1,0 +1,155 @@
+.page {
+  --ink: #17161c;
+  --pink: #ffa7d4;
+  min-height: 100svh;
+  background: var(--ink);
+  color: var(--ink);
+  font-family: system-ui, sans-serif;
+}
+
+.header {
+  min-height: 68px;
+  padding: 10px clamp(17px, 4vw, 64px);
+  display: flex;
+  flex-wrap: wrap;
+  align-items: center;
+  justify-content: space-between;
+  gap: 4px 24px;
+  background: var(--pink);
+  border-bottom: 1px solid rgb(23 22 28 / 20%);
+}
+
+.brand, .nav {
+  display: flex;
+  align-items: center;
+  gap: 12px;
+  min-height: 44px;
+}
+
+.brand {
+  font-size: 1.2rem;
+  font-weight: 850;
+  letter-spacing: -.065em;
+}
+
+.nav {
+  gap: clamp(14px, 3vw, 36px);
+  font-weight: 700;
+  font-size: .875rem;
+}
+
+.nav a {
+  display: inline-flex;
+  align-items: center;
+  min-height: 44px;
+  text-decoration: underline;
+  text-underline-offset: .23em;
+}
+
+.hero {
+  display: grid;
+  grid-template-columns: 1fr 1fr;
+  min-height: calc(100svh - 68px);
+}
+
+.cover {
+  display: grid;
+  align-content: center;
+  justify-items: start;
+  padding: clamp(32px, 7vw, 120px);
+  background-color: var(--pink);
+  background-image:
+    linear-gradient(90deg, var(--pink), transparent 82%),
+    repeating-linear-gradient(90deg, transparent 0 55px, #a246752d 55px 56px),
+    repeating-linear-gradient(0deg, transparent 0 55px, #a246752d 55px 56px);
+}
+
+.eyebrow {
+  margin: 0 0 27px;
+  padding: 7px 10px;
+  border-radius: 4px;
+  background: #faf7f9;
+  font: 700 .68rem/1.3 ui-monospace, monospace;
+  letter-spacing: .14em;
+  text-transform: uppercase;
+}
+
+.cover h1 {
+  margin: 0;
+  font-family: system-ui, sans-serif;
+  font-size: clamp(5.1rem, 12vw, 12rem);
+  line-height: .82;
+  font-weight: 900;
+  letter-spacing: -.077em;
+}
+
+.cover h1 span {
+  display: block;
+}
+
+.tagline {
+  margin: 30px 0 0;
+  font-size: clamp(1.15rem, 2.3vw, 2.25rem);
+  font-weight: 740;
+  line-height: 1.1;
+  letter-spacing: -.045em;
+}
+
+.screens {
+  display: grid;
+  align-content: center;
+  justify-items: center;
+  gap: 24px;
+  margin: 0;
+  padding: 32px 18px;
+  color: #fff8fb;
+}
+
+.phones {
+  position: relative;
+  width: min(100%, 510px);
+  aspect-ratio: 1 / 1.15;
+}
+
+.primary, .secondary {
+  position: absolute;
+  height: auto;
+  border: 5px solid #36333c;
+  border-radius: clamp(16px, 4vw, 34px);
+  box-shadow: 0 18px 32px #0008;
+}
+
+.primary {
+  width: 52%;
+  left: 12%;
+  top: 0;
+  transform: rotate(-5deg);
+}
+
+.secondary {
+  width: 42%;
+  right: 8%;
+  top: 12%;
+  transform: rotate(8deg);
+}
+
+.screens figcaption {
+  max-width: 31ch;
+  text-align: center;
+  line-height: 1.5;
+  font-weight: 600;
+}
+
+@media (max-width: 760px) {
+  .hero {
+    grid-template-columns: 1fr;
+  }
+
+  .cover h1 {
+    font-size: clamp(5.1rem, 23vw, 10rem);
+  }
+
+  .screens {
+    padding-block: 40px;
+  }
+}

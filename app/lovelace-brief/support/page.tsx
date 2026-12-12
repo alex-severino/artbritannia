@@ -37,6 +37,7 @@ export default function LovelaceBriefSupport() {
             support with the address you use for the app. You can also contact
             us to request deletion of your account.
           </p>
+          <p><a className={styles.email} href="/lovelace-brief/privacy">Privacy Policy</a></p>
         </section>
       </div>
     </main>
